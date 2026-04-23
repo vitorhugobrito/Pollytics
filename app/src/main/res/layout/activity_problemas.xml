@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ProblemasActivity">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:background="#F5F5F5"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:text="Principais Problemas"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <CheckBox
+            android:id="@+id/checkSaude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Saúde"/>
+
+        <CheckBox
+            android:id="@+id/checkEducacao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Educação"/>
+
+        <CheckBox
+            android:id="@+id/checkTransporte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Transporte"/>
+
+        <CheckBox
+            android:id="@+id/checkViolencia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Violência"/>
+
+        <Button
+            android:id="@+id/btnProximo"
+            android:text="Finalizar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
